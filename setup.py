@@ -33,7 +33,7 @@ setup(
         'future==0.18.2',
         'gitpython==3.1.29',
         'h5io==0.1.7',
-        'h5py==3.7.0',
+        'h5py==3.15.1',
         'numpy==1.23.5',
         'pandas==1.5.2',
         'pathlib2==2.3.7.post1',
