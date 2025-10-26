@@ -38,7 +38,7 @@ setup(
         'pandas==1.5.2',
         'pathlib2==2.3.7.post1',
         'pint==0.20.1',
-        'psutil==5.9.4',
+        'psutil==7.1.2',
         'pyfileindex==0.0.7',
         'pysqa==0.0.17',
         'sqlalchemy==1.4.45',
