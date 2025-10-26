@@ -29,7 +29,7 @@ setup(
     keywords='pyiron',
     packages=find_packages(exclude=["*tests*", "*docs*", "*binder*", "*conda*", "*notebooks*", "*.ci_support*"]),
     install_requires=[
-        'dill==0.3.6',
+        'dill==0.4.0',
         'future==0.18.2',
         'gitpython==3.1.29',
         'h5io==0.1.7',
