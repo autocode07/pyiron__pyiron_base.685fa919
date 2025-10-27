@@ -195,7 +195,7 @@ class GenericPath(object):
             return None
 
 
-class ProjectPath(GenericPath):
+class ProjectPath():
     def __init__(self, path):
         """
         Open a new or an existing project. The project is defined by providing a relative or an
