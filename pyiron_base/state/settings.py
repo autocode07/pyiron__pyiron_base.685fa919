@@ -502,9 +502,6 @@ class Settings(metaclass=Singleton):
 
     @staticmethod
     def _fix_boolean_var_in_config(config):
-        for k, v in config.items():
-            if k in ["project_check_enabled", "disable_database"]:
-                config[k] = ast.literal_eval(v)
         return config
 
 
