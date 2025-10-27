@@ -122,11 +122,7 @@ class DatabaseManager(metaclass=Singleton):
         accessable.
         """
         if self._database is None and not self.database_is_disabled:
-            self._database = DatabaseAccess(
-                self.sql_connection_string,
-                self.sql_table_name,
-                timeout=self.connection_timeout,
-            )
+            pass
 
     def switch_to_local_database(self, file_name="pyiron.db", cwd=None):
         """
