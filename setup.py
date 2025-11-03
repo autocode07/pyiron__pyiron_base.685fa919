@@ -39,7 +39,7 @@ setup(
         'pathlib2==2.3.7.post1',
         'pint==0.20.1',
         'psutil==5.9.4',
-        'pyfileindex==0.0.7',
+        'pyfileindex==0.0.44',
         'pysqa==0.0.17',
         'sqlalchemy==1.4.45',
         'tables==3.7.0',
