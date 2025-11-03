@@ -43,7 +43,7 @@ setup(
         'pysqa==0.0.17',
         'sqlalchemy==1.4.45',
         'tables==3.7.0',
-        'tqdm==4.64.1',
+        'tqdm==4.67.1',
         'traitlets==5.7.1',
     ],
     cmdclass=versioneer.get_cmdclass(),
